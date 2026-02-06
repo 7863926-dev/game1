@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <!-- saved from url=(0035)https://yctvbqdo7iaca.ok.kimi.link/ -->
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     
